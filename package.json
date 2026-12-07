@@ -61,7 +61,7 @@
     "@typescript/native-preview": "^7.0.0-dev.20260505.1",
     "@vitejs/plugin-react": "^6.1.2",
     "@vitest/coverage-istanbul": "^5.0.0",
-    "axe-core": "4.14.0",
+    "axe-core": "4.14.1",
     "cheerio": "^1.0.0",
     "concurrently": "^10.0.0",
     "electron": "^45.0.0",
@@ -72,9 +72,9 @@
     "husky": "9",
     "lint-staged": "^17.0.0",
     "next": "patch:next@npm%3A16.4.6#~/.yarn/patches/next-npm-16.4.6-b100b90213.patch",
-    "oxfmt": "^0.77.0",
+    "oxfmt": "^0.81.0",
     "oxlint": "^1.63.0",
-    "playwright": "1.65.0",
+    "playwright": "1.65.2",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "react-icons": "^5.5.0",
@@ -115,7 +115,7 @@
       "artifactName": "DOSGamesPortable.AppImage"
     }
   },
-  "packageManager": "yarn@4.18.1",
+  "packageManager": "yarn@4.19.0",
   "dependenciesMeta": {
     "sharp": {
       "built": true
